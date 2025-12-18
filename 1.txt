@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int number;
+    
+    cout << "[ + ] Введите число: ";
+    cin >> number;
+    
+    cout << endl;
+    
+    int counter = number;  // Создаем копию для отсчета
+    
+    while (counter > 0) {
+        cout << "Отсчет: " << counter << endl;
+        counter--;
+    }
+    
+    cout << endl << "[ + ] Старт!" << endl;
+    
+    return 0;
+}
